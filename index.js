@@ -40,7 +40,7 @@ const PREFIX = '.';
 
 // GÖRSEL LİNKLERİ
 const ITIRAF_BG_URL = 'https://i.imgur.com/54vCpbO.png';
-const DC_BG_URL = 'https://i.imgur.com/8QMkUw1.png';
+const DC_BG_URL = 'https://i.imgur.com/UwAOm7o.png';
 
 // Hafızada tutulan veriler
 const evlilikTeklifleri = new Map();
@@ -58,29 +58,60 @@ const spotifyList = [
 
 // DOĞRULUK VE CESARET SORULARI
 const dogrulukSorulari = [
-    "Bize karşı tarafla yaşadığın en erotik anı anlat ?",
-    "Şuan burda bulunan en yakışıklı/güzel kişi kim ?",
-    "Bize bir sıçış hikayeni anlat?",
+    "Şuan burda kimsenin bilmediği bir gerçeği açıkla ?",
+    "Bize bir sıçış hikayeni anlat ?",
+    "Karşı cinste olmazsa olmaz nedir ?",
     "Burda buluanan biri ile sevgili olacak olsan kim olurdu ?",
     "Bir ünlü ile yaşamak istediğin fantezi ?",
-    "Kaç İlişkin oldu ?",
+    "Bu soruyu Aklından sor ?",
     "Karşı cinste en çok ilgi duyduğun yer ?",
     "En sevmediğin huyun nedir ?",
-    "Burada bulunan biri ile yat birini öp birini öldür ?",
+    "Bu hayatta ki amacın ne ?",
     "Burada bulunan birinde ki en ilgi çekici yapısı/tipi ?",
-    "Kendinde beğenmediğin bir özellik ?"
+    "Kendinde beğenmediğin bir özellik ?",
+    "En çekici bulduğun vücut özelliği nedir ?",
+    "Bu soruyu aklından sor ?",
+    "Hiç birini kıskandırmak için başka biriyle yakın davrandın mı ?",
+    "Burda birini Pegle / Kırbaçla / Bağla ?",
+    "Yatakta en sevdiğin pozisyon nedir  ?",
+    "Burda bulunan iki kişi denize düşmüş birini kurtarabilirsin o kişi kim olurdu ?",
+    "Burda bulunan birini bir eşya yapmak istesen kimi ne yapardın ?",
+    "Bu soruyu Aklından sor ?",
+    "Şuan burda en çekici kişi kim ?",
+    "Burda birini bir hayvan yapmak istesen bu kişi kim olurdu ?",
+    "Burda en gıcık olduğun kişi kim ?",
+    "Burada bulunan birine Bir şeyleri itiraf et ?",
+    "Bir yeteneğin olcak olsa bu ne olurdu ?",
+    "Rakibin olabilcek kişi kim burda  ?",
+    "Bu soruyu aklından sor  ?",
+    "Hiç ölümden döndüğün an oldu mu anısını anlat ?",
+    "En utanç verici anını anlat ?",
+    "Hayatında ki dönüm noktası ?",
+    "5 Sene sonra kendini nerde görüyorsun ?",
+    "Bu soruyu aklından sor ?",
+    "Sana göre burda en yalanacı kişi kim ?",
+    "Kendinde değiştirmek istediğin tipin / vücut tipin ?",
+    "Senden hoşlandığını düşündüğün biri var mı tanıdığımız ?",
+    "Buradaki kişilerden hangisi hakkında fikrin tamamen değişti? Neden ?",
+    "Buradaki kişilerden hangisinin seni gizlice kıskandığını düşünüyorsun ?",
+    "Buradaki kişilerden hangisinin geçmişini öğrenmek isterdin?"
 ];
 
 const cesaretSorulari = [
-    "Burada birine itirafta bulun",
+    "Burada birine anlık fotonu at",
     "Seste 2 Kere Havla",
     "Sana denilen herhangi bir şeyi yap",
     "Burada bulunanlara birine yalan diğerine doğru birşey söyle",
     "Kendine hakaret et",
     "Bize bir fotoğraf yolla kendine ait.",
     "Bize miyavlamanı göster",
-    "Burda bulunan birine (karşı cins) aşık olduğunu söyle",
-    "Sana verilen görevi yap"
+    "Burda birine ağır hakaretler et ",
+    "Burda birine ciddi şekilde çıkma teklifi et",
+    "Sana denilen herhangi birşeyi yap ",
+    "Şanslısın pas geçildi.",
+    "Sunucunun adını istediğin birşey yap.",
+    "Discord durumunu 30 dakika boyunca grubun belirlediği şekilde değiştir.",
+    "Sunucuda birine istediğin bir rolü oluştu ver (1 günlük) "
 ];
 
 // Hata yakalayıcılar
